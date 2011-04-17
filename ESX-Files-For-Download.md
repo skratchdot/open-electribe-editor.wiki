@@ -1,0 +1,13 @@
+Below is list of publicly available .esx files that I've collected.  If you have a file you would like to share (and you own the copyright), please let me know (or edit this wiki page).  
+  
+#### List Of Files ####
+- [ESX-Factory-Data.esx](http://open-electribe-editor.googlecode.com/svn/_electribe_/files/ESX-Factory-Data.esx) - This is the file that comes preloaded when you buy a Korg ESX-1.  
+  
+- [ES1-Factory-Data.esx](http://open-electribe-editor.googlecode.com/svn/_electribe_/files/ES1-Factory-Data.esx) - This is the file that comes preloaded when you buy a Korg ES-1.  I have converted the format from .es1 to .esx so some of the data may not sound exactly like it does on the ES-1.  
+  
+- [Chronic-Interactive.esx](http://open-electribe-editor.googlecode.com/svn/_electribe_/files/Chronic-Interactive.esx) - A free/open file I downloaded once for the ES-1.  I have converted it to .esx format.  
+  
+- [ES1-Sound-Designer.esx](http://open-electribe-editor.googlecode.com/svn/_electribe_/files/ES1-Sound-Designer.esx) - A free/open file I downloaded once for the ES-1.  I have converted it to .esx format.  
+  
+- [Two-Lone-Swordsman.esx](http://open-electribe-editor.googlecode.com/svn/_electribe_/files/Two-Lone-Swordsman.esx) - A free/open file I downloaded once for the ES-1.  I have converted it to .esx format.  
+  
