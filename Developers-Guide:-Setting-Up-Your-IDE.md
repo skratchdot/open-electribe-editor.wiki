@@ -171,7 +171,16 @@ Expand the "com.skratchdot.electribe.model.esx.editor" project.
 [[images/ide/12b.png]]
 
   c) Click on the "plugins" tab.  
+  
+[[images/ide/12c.png]]
+
   d) Click the "Deselect All" button. Now click the "Add Required Plugins" button multiple twice.  
+  
+[[images/ide/12d.png]]
+
   e) Click the "Run" button. The program should compile and "Open Electribe Editor" should open up.  
+  
+[[images/ide/12e.png]]
+
   
   
