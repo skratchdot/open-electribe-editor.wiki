@@ -1,10 +1,10 @@
 ## Summary ##
-This guide will show you how to compile the source code for "Open Electribe Editor" using the Eclipse IDE.  This guide was written using Ubuntu 10.10, but the steps should be basically the same for Windows or Mac users.  
+This guide will show you how to compile the source code for "Open Electribe Editor" using the Eclipse IDE.  It was written using Ubuntu 10.10, but the steps should be basically the same for Windows or Mac users.  
   
 ## STEPS ##
 
 #### Step 1 ####
-Download Eclipse.  Since we make use of EMF, you will need to download the Eclipse Modeling Components version.
+Download Eclipse by visiting <http://www.eclipse.org/downloads/>.  Since we make use of EMF, you will need to download the "Eclipse Modeling Components" version.
   
 [[images/ide/01.png]]
 
@@ -19,35 +19,35 @@ Save the archive to your downloads folder: ~/Downloads
 [[images/ide/03.png]]
 
 #### Step 4 ####
-Open a terminal window:
+Open a terminal window by using the following path in the menubar:
 
     Applications->Accessories->Terminal  
   
-In the terminal type the following command:
+Now we'll switch to a superuser by entering the following command in the terminal (you will have to enter your root password afterwards):
 
     sudo -s
   
 [[images/ide/04a.png]]
 
-In the terminal type the following command:
+Now change to the directory where we downloaded Eclipse to.  In the terminal type the following command:
 
     cd ~/Downloads
   
 [[images/ide/04b.png]]
 
-In the terminal type the following command:
+Now extract the Eclipse download to the /opt folder by entering the following command in the terminal:
 
     tar -xvf eclipse-modeling-helios-SR2-incubation-linux-gtk.tar.gz && mv eclipse /opt
   
 [[images/ide/04c.png]]
 
-In the terminal type the following command:
+Change to the newly created Eclipse directory by entering:
 
     cd /opt/eclipse
   
 [[images/ide/04d.png]]
 
-In the terminal type the following command:
+Now we can exit the terminal by entering:
 
     exit
 
@@ -76,7 +76,7 @@ When asked for a workspace, you can leave the default, and click OK:
 [[images/ide/07.png]]
 
 #### Step 8 ####
-Now we can install eGit (http://download.eclipse.org/egit/), by adding a new update site in Eclipse:  
+Now we can install eGit (<http://download.eclipse.org/egit/>), by adding a new update site in Eclipse:  
 
   a) In Eclipse, open the "Install New Software" dialog: "Help"->"Install New Software..."  
   
