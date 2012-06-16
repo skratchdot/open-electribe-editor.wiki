@@ -11,3 +11,4 @@ Below is list of publicly available .esx files that I've collected.  If you have
   
 - [Two-Lone-Swordsman.esx](http://open-electribe-editor.googlecode.com/svn/_electribe_/files/Two-Lone-Swordsman.esx) - A free/open file I downloaded once for the ES-1.  I have converted it to .esx format.  
   
+- [CX500](http://dl.dropbox.com/u/4138981/CX500.ESX) - Modified / Circuit bent CX500 samples provided by [carillionaudio](http://carillonaudio.wordpress.com/2012/05/29/esx_sample_pack_1/).
