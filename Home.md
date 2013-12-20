@@ -1,5 +1,5 @@
 Welcome to the Open Electribe Editor wiki.  Below you will find links to the various wiki pages.  
   
-1) [[Developers Guide: Setting Up Your IDE]]  
-2) [[ESX Files For Download]]  
-  
+1. [[ESX Files For Download]]  
+2. [[Developers Guide: Setting Up Your IDE]]  
+3. [An Explanation of the ESX-1 and Open Electribe Editor](https://groups.google.com/d/msg/open-electribe-editor/qE2gsajO6I0/eoHl3CFOp7UJ)  
