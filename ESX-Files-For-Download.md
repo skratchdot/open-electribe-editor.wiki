@@ -2,6 +2,8 @@ Below is list of publicly available .esx files that I've collected.  If you have
   
 #### List Of Files ####
 - [ESX-Factory-Data.esx](http://open-electribe-editor.googlecode.com/svn/_electribe_/files/ESX-Factory-Data.esx) - This is the file that comes preloaded when you buy a Korg ESX-1.  
+
+- [USA_ESXSD_Factory.zip](http://i.korg.com/uploads/Download/USA_ESXSD_Factory.zip) - This is the file that comes preloaded when you buy a Korg ESX-1 SD.
   
 - [ES1-Factory-Data.esx](http://open-electribe-editor.googlecode.com/svn/_electribe_/files/ES1-Factory-Data.esx) - This is the file that comes preloaded when you buy a Korg ES-1.  I have converted the format from .es1 to .esx so some of the data may not sound exactly like it does on the ES-1.  
   
