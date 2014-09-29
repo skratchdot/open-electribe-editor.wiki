@@ -13,6 +13,13 @@ Below is list of publicly available .esx files that I've collected.  If you have
   
 - [Two-Lone-Swordsman.esx](http://open-electribe-editor.googlecode.com/svn/_electribe_/files/Two-Lone-Swordsman.esx) - A free/open file I downloaded once for the ES-1.  I have converted it to .esx format.  
   
-- [CX500](http://dl.dropbox.com/u/4138981/CX500.ESX) - Modified / Circuit bent CX500 samples provided by [carillionaudio](http://carillonaudio.wordpress.com/2012/05/29/esx_sample_pack_1/).
+- [CX500](https://www.dropbox.com/s/2sq4qmx541cgkt8/CX500.ESX?dl=1) - Modified / Circuit bent CX500 samples provided by [carillionaudio](http://carillonaudio.wordpress.com/2012/05/29/esx_sample_pack_1/).
 
 - [FANGEL2.ESX](https://s3.amazonaws.com/teamslava/esx/FANGEL2.ESX) - Slava offers Korg Electribe ESX files for download ([xlr8r article](http://www.xlr8r.com/gear/2014/03/slava-offers-korg-electribe-esx-))
+
+### Additional Tools / Files
+
+The [electribrary](http://electribrary.2webapp.com/) site compiles a bunch of different downloads relating to electribes.  For more esx files, you can check there:
+
+http://electribrary.2webapp.com/search?tags=esxfile
+
