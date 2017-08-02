@@ -1,4 +1,10 @@
-# Installing Java6 on OSX
+## Download Open Electribe Editor (for Sierra)
+
+You probably want this version:
+
+[OpenElectribeEditor-v1.2.0-macosx.cocoa.x86_64.tar.gz](https://storage.googleapis.com/google-code-archive-downloads/v2/code.google.com/open-electribe-editor/OpenElectribeEditor-v1.2.0-macosx.cocoa.x86_64.tar.gz)
+
+## Installing Java6 on OSX
 
 1. Install [homebrew](https://brew.sh/)
 2. Install caskroom versions: `brew tap caskroom/versions` (see: [homebrew-versions](https://github.com/caskroom/homebrew-versions))
