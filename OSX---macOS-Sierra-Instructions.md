@@ -16,4 +16,8 @@ __Now you *should* be able to run OpenElectribeEditor on newer versions of OSX__
 
 - If you are still seeing an **"unable to open companion shared library"** error, try **right-clicking** -> **"show package contents"**, then running the program from there.
 
-- You may need to start the program with the following command: `xattr -c OpenElectribeEditor.app` (see: https://github.com/skratchdot/open-electribe-editor/issues/35#issuecomment-350432943)
+- You may need to start the program with the following command:
+```
+xattr -c OpenElectribeEditor.app
+```
+(see: https://github.com/skratchdot/open-electribe-editor/issues/35#issuecomment-350432943)
