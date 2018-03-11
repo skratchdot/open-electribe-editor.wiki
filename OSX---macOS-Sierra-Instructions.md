@@ -24,6 +24,8 @@ xattr -c OpenElectribeEditor.app
 ```
 (see: https://github.com/skratchdot/open-electribe-editor/issues/35#issuecomment-350432943)
 
+- ANOTHER NOTE: the only way I've been able to get it to run on High Sierra, is making sure java6 is the *only* jvm I have installed on my system.
+
 #### Make sure java6 is your default:
 
 https://stackoverflow.com/questions/21964709/how-to-set-or-change-the-default-java-jdk-version-on-os-x/24657630#24657630
